@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | Portfolio ธนวัฒน์ เพ็ญไพรัตน์กุล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#0B2B6B',dark:'#071B45',soft:'#E8EDF7'},gold:{DEFAULT:'#C79A2B',light:'#E9D18C'}},
+fontFamily:{sans:['"IBM Plex Sans Thai"','sans-serif'],serif:['"Noto Serif Thai"','serif']}}}}
+</script>
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-navy-dark/95 backdrop-blur border-b border-gold/40">
+ <div class="max-w-6xl mx-auto px-5 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+  <a href="index.html" class="font-serif text-white text-lg">ธนวัฒน์ <span class="text-gold">เพ็ญไพรัตน์กุล</span></a>
+  <!-- เมนูลิงก์ไปทั้ง 5 หน้า อยู่ด้านบนขวา (แสดงทุกขนาดหน้าจอ) -->
+  <nav class="flex flex-wrap justify-end gap-x-5 gap-y-1 text-sm ml-auto" aria-label="เมนูหลัก"><a href="index.html" class="text-gold border-b-2 border-gold pb-1 transition-colors" aria-current="page">หน้าแรก</a><a href="about.html" class="text-white hover:text-gold transition-colors">ประวัติ</a><a href="projects.html" class="text-white hover:text-gold transition-colors">ผลงาน</a><a href="activities.html" class="text-white hover:text-gold transition-colors">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="text-white hover:text-gold transition-colors">ติดต่อ</a></nav>
+ </div>
+</header>
+<main>
+<section class="bg-navy-dark text-white">
+ <div class="max-w-6xl mx-auto px-5 py-16 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+   <p class="text-gold-light text-sm">Student Portfolio · TCAS รอบ Portfolio</p>
+   <h1 class="font-serif text-4xl md:text-5xl leading-tight mt-3">สวัสดีครับ ผมธนวัฒน์ เพ็ญไพรัตน์กุล</h1>
+   <p class="mt-5 text-slate-200 leading-relaxed max-w-prose">นักเรียนโรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา ผู้มุ่งมั่นศึกษาต่อ <strong class="text-gold-light">คณะเทคนิคการแพทย์ สาขาวิชาเทคนิคการแพทย์</strong> เพื่อเป็นส่วนหนึ่งของการวินิจฉัยโรคที่แม่นยำและช่วยดูแลสุขภาพของผู้คน</p>
+   <div class="mt-8 flex flex-wrap gap-3"><a href="projects.html" class="inline-block bg-gold text-navy-dark font-semibold px-6 py-3 rounded hover:bg-gold-light transition-colors">ดูผลงานของฉัน</a><a href="contact.html" class="inline-block border border-gold text-gold px-6 py-3 rounded hover:bg-gold hover:text-navy-dark transition-colors">ติดต่อฉัน</a></div>
+  </div>
+  <div class="relative max-w-sm mx-auto w-full">
+   <div class="absolute -right-3 -bottom-3 w-full h-full border-2 border-gold rounded-lg"></div>
+   <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+<img src="Images/proflie.jpg" alt="รูปโปรไฟล์นักเรียน" loading="lazy" class="relative w-full aspect-square object-cover rounded-lg">
+  </div>
+ </div>
+</section>
+<section class="max-w-6xl mx-auto px-5 pt-16">
+ <h2 class="font-serif text-3xl text-navy">ผลงานเด่น</h2>
+ <p class="text-slate-600 mt-2">สามชิ้นงานที่สะท้อนความสนใจด้านวิทยาศาสตร์การแพทย์</p>
+ <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-8"><article class="proj-card bg-white rounded-lg overflow-hidden shadow border border-slate-200 flex flex-col">
+  <!-- เปลี่ยนเป็นภาพหน้าปกผลงานชิ้นที่ 1: images/project1.jpg -->
+<img src="Images/act1.jpg" alt="โครงงานตรวจคุณภาพน้ำด้วยจุลินทรีย์ดัชนี" loading="lazy" class="w-full aspect-video object-cover">
+  <div class="p-5 flex flex-col grow">
+   <span class="text-xs text-gold font-semibold">วิชาการ</span>
+   <h3 class="font-serif text-navy text-lg mt-1">การแข่งขันเกมการ์ดตัวเลข Speed Treasure&nbsp;</h3>
+   <p class="text-sm text-slate-600 mt-2 grow">เข้าร่วมการแข่งขันเกมการ์ดคิดเลขเร็ว และสามารถคว้ารางวัลรองชนะเลิศอันดับที่ 2 ของประเทศไทย&nbsp;</p>
+   <a href="projects.html" class="mt-4 self-start inline-block bg-gold text-navy-dark font-semibold px-6 py-3 rounded hover:bg-gold-light transition-colors text-sm !px-4 !py-2" >ดูรายละเอียดในหน้าผลงาน</a>
+  </div>
+ </article><article class="proj-card bg-white rounded-lg overflow-hidden shadow border border-slate-200 flex flex-col">
+  <!-- เปลี่ยนเป็นภาพหน้าปกผลงานชิ้นที่ 2: images/project2.jpg -->
+<img src="Images/act2.jpg" alt="ฤทธิ์ต้านแบคทีเรียของสารสกัดสมุนไพรไทย" loading="lazy" class="w-full aspect-video object-cover">
+  <div class="p-5 flex flex-col grow">
+   <span class="text-xs text-gold font-semibold">วิชาการ</span>
+   <h3 class="font-serif text-navy text-lg mt-1">Pharmacy Camp in Mahidol U.</h3>
+   <p class="text-sm text-slate-600 mt-2 grow">เข้าร่วมกิจกรรม ทำแล็ป เพื่อนำไปศึกษาค้นคว้า เกี่ยวกับแบคทีเรียต่อ</p>
+   <a href="projects.html" class="mt-4 self-start inline-block bg-gold text-navy-dark font-semibold px-6 py-3 rounded hover:bg-gold-light transition-colors text-sm !px-4 !py-2" >ดูรายละเอียดในหน้าผลงาน</a>
+  </div>
+ </article><article class="proj-card bg-white rounded-lg overflow-hidden shadow border border-slate-200 flex flex-col">
+  <!-- เปลี่ยนเป็นภาพหน้าปกผลงานชิ้นที่ 3: images/project3.jpg -->
+<img src="Images/act3.jpg" alt="การทดลองหมู่เลือด ABO ในห้องปฏิบัติการ" loading="lazy" class="w-full aspect-video object-cover">
+  <div class="p-5 flex flex-col grow">
+   <span class="text-xs text-gold font-semibold">วิชาการ</span>
+   <h3 class="font-serif text-navy text-lg mt-1">การสอบแข่งขันทางคณิตศาสตร์ To Be Number One&nbsp; &nbsp;</h3>
+   <p class="text-sm text-slate-600 mt-2 grow">เข้าร่วม การสอบแข่งขันทางคณิตศาสตร์ ได้ 90 คะแนนและสามารถคว้ารางวัลเหรียญทองอันดับที่ 4 ของประเทศ พร้อมถ้วยรางวัล และเกียรติบัตร</p>
+   <a href="projects.html" class="mt-4 self-start inline-block bg-gold text-navy-dark font-semibold px-6 py-3 rounded hover:bg-gold-light transition-colors text-sm !px-4 !py-2" >ดูรายละเอียดในหน้าผลงาน</a>
+  </div>
+ </article></div>
+</section>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy-dark text-slate-300 mt-16">
+ <div class="max-w-6xl mx-auto px-5 py-8 grid gap-4 md:grid-cols-2 items-center text-sm">
+  <p><span class="text-gold font-semibold">ธนวัฒน์ เพ็ญไพรัตน์กุล</span><br>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา · มุ่งสู่คณะเทคนิคการแพทย์</p>
+  <p class="md:text-right">Portfolio สำหรับ TCAS รอบ Portfolio<br>&copy; 2026 สงวนลิขสิทธิ์</p>
+ </div>
+</footer>
+<script>
+// กันรูปแตก: ถ้ารูปโหลดไม่ได้ จะแสดงภาพแทนสีน้ำเงิน
+function fix(i){if(!i.dataset.f){i.dataset.f=1;i.src='https://placehold.co/800x600/0B2B6B/E9D18C?text=Image'}}
+document.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>fix(i));if(i.complete&&i.naturalWidth===0)fix(i)});
+
+</script>
+</body>
+</html>

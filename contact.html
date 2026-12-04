@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio ธนวัฒน์ เพ็ญไพรัตน์กุล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#0B2B6B',dark:'#071B45',soft:'#E8EDF7'},gold:{DEFAULT:'#C79A2B',light:'#E9D18C'}},
+fontFamily:{sans:['"IBM Plex Sans Thai"','sans-serif'],serif:['"Noto Serif Thai"','serif']}}}}
+</script>
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-navy-dark/95 backdrop-blur border-b border-gold/40">
+ <div class="max-w-6xl mx-auto px-5 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+  <a href="index.html" class="font-serif text-white text-lg">ธนวัฒน์ <span class="text-gold">เพ็ญไพรัตน์กุล</span></a>
+  <!-- เมนูลิงก์ไปทั้ง 5 หน้า อยู่ด้านบนขวา (แสดงทุกขนาดหน้าจอ) -->
+  <nav class="flex flex-wrap justify-end gap-x-5 gap-y-1 text-sm ml-auto" aria-label="เมนูหลัก"><a href="index.html" class="text-white hover:text-gold transition-colors">หน้าแรก</a><a href="about.html" class="text-white hover:text-gold transition-colors">ประวัติ</a><a href="projects.html" class="text-white hover:text-gold transition-colors">ผลงาน</a><a href="activities.html" class="text-white hover:text-gold transition-colors">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="text-gold border-b-2 border-gold pb-1 transition-colors" aria-current="page">ติดต่อ</a></nav>
+ </div>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-5 pt-14">
+ <h1 class="font-serif text-4xl text-navy">ติดต่อ</h1>
+ <div class="grid md:grid-cols-2 gap-10 mt-8">
+  <div>
+   <ul class="space-y-4">
+    <li class="flex gap-3"><span aria-hidden="true">✉️</span><div><b class="text-navy">อีเมล</b><br>thanawat@example.com</div></li>
+    <li class="flex gap-3"><span aria-hidden="true">📞</span><div><b class="text-navy">โทรศัพท์</b><br>08x-xxx-xxxx</div></li>
+    <li class="flex gap-3"><span aria-hidden="true">💬</span><div><b class="text-navy">Line</b><br>@thanawat</div></li>
+    <li class="flex gap-3"><span aria-hidden="true">📷</span><div><b class="text-navy">Instagram</b><br>@thanawat.p</div></li>
+   </ul>
+   <p class="text-xs text-slate-500 mt-4">ข้อมูลข้างต้นเป็นตัวอย่าง ให้แก้เป็นข้อมูลของคุณ</p>
+   <div class="mt-6 w-40">
+    <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me" alt="QR Code Line" class="w-full aspect-square object-cover rounded border-2 border-gold">
+    <p class="text-sm text-center mt-1">สแกนเพื่อเพิ่มเพื่อน Line</p>
+   </div>
+  </div>
+  <!-- ฟอร์มนี้ยังไม่ส่งข้อความจริง ถ้าต้องการให้ส่งอีเมลได้ ให้ใส่บริการ เช่น Formspree ที่ action -->
+  <form id="cf" class="space-y-4 bg-navy-soft p-6 rounded-lg">
+   <label class="block text-sm font-semibold text-navy">ชื่อ<input required name="name" class="w-full mt-1 border border-slate-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold"></label>
+   <label class="block text-sm font-semibold text-navy">อีเมล<input required type="email" name="email" class="w-full mt-1 border border-slate-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold"></label>
+   <label class="block text-sm font-semibold text-navy">ข้อความ<textarea required name="msg" rows="5" class="w-full mt-1 border border-slate-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold"></textarea></label>
+   <button type="submit" class="inline-block bg-gold text-navy-dark font-semibold px-6 py-3 rounded hover:bg-gold-light transition-colors">ส่งข้อความ</button>
+   <p id="ok" class="hidden text-navy font-semibold">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อ</p>
+  </form>
+ </div>
+</section>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy-dark text-slate-300 mt-16">
+ <div class="max-w-6xl mx-auto px-5 py-8 grid gap-4 md:grid-cols-2 items-center text-sm">
+  <p><span class="text-gold font-semibold">ธนวัฒน์ เพ็ญไพรัตน์กุล</span><br>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา · มุ่งสู่คณะเทคนิคการแพทย์</p>
+  <p class="md:text-right">Portfolio สำหรับ TCAS รอบ Portfolio<br>&copy; 2026 สงวนลิขสิทธิ์</p>
+ </div>
+</footer>
+<script>
+// กันรูปแตก: ถ้ารูปโหลดไม่ได้ จะแสดงภาพแทนสีน้ำเงิน
+function fix(i){if(!i.dataset.f){i.dataset.f=1;i.src='https://placehold.co/800x600/0B2B6B/E9D18C?text=Image'}}
+document.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>fix(i));if(i.complete&&i.naturalWidth===0)fix(i)});
+document.getElementById('cf').onsubmit=e=>{e.preventDefault();e.target.reset();document.getElementById('ok').classList.remove('hidden')};
+</script>
+</body>
+</html>
